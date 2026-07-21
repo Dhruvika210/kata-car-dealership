@@ -2,6 +2,6 @@
   "dialect": "postgresql",
   "schema": "./src/db/schema.ts",
   "dbCredentials": {
-    "url": "postgresql://postgres:9999@127.0.0.1:5432/app_db"
+    "url": "postgresql://neondb_owner:YOUR_PASSWORD@ep-falling-fire-azn4mewa.c-3.ap-southeast-1.aws.neon.tech/neondb?sslmode=require"
   }
 }
